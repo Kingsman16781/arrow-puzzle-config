@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "ads_enabled": true,
+
+  "ad_units": {
+    "android": {
+      "interstitial": "ca-app-pub-3940256099942544/1033173712",
+      "rewarded": "ca-app-pub-3940256099942544/5224354917",
+      "banner": "ca-app-pub-3940256099942544/9214589741",
+      "app_open": "ca-app-pub-3940256099942544/9257395921"
+    },
+    "ios": {
+      "interstitial": "ca-app-pub-3940256099942544/4411468910",
+      "rewarded": "ca-app-pub-3940256099942544/1712485313",
+      "banner": "ca-app-pub-3940256099942544/2435281174",
+      "app_open": "ca-app-pub-3940256099942544/5575463023"
+    }
+  },
+
+  "interstitial": {
+    "enabled": true,
+    "first_level": 8,
+    "every_n_levels": 3,
+    "min_seconds_between": 90,
+    "min_session_seconds": 60,
+    "cooldown_after_rewarded_seconds": 90,
+    "max_per_session": 10,
+    "on_retry": true,
+    "retry_every_n": 3
+  },
+
+  "rewarded": {
+    "enabled": true,
+    "grant_if_unavailable": true,
+    "continue":   { "enabled": true, "hearts": 1, "max_per_level": 2 },
+    "hint":       { "enabled": true, "amount": 2 },
+    "skip_level": { "enabled": true, "after_fails": 3 },
+    "bonus_hint": { "enabled": true, "every_n_levels": 4, "amount": 1 }
+  },
+
+  "banner": {
+    "enabled": false,
+    "first_level": 15
+  },
+
+  "app_open": {
+    "enabled": false,
+    "first_level": 10,
+    "min_background_seconds": 30,
+    "cooldown_seconds": 300
+  },
+
+  "tracking": {
+    "meta_ad_impression": true,
+    "firebase_ad_impression": false,
+    "revenue_milestones": [0.01, 0.03, 0.05, 0.1, 0.25, 0.5, 1.0],
+    "level_milestones": [3, 5, 10, 20, 30, 50, 75, 100, 150, 200, 300, 500]
+  },
+
+  "privacy_policy_url": ""
+}
